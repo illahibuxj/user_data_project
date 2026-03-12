@@ -1,0 +1,22 @@
+[project]
+name = "user-data-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Illahi Bux Jagirani",email = "155870604+illahibuxj@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi (>=0.135.1,<0.136.0)",
+    "uvicorn (>=0.41.0,<0.42.0)",
+    "streamlit (>=1.55.0,<2.0.0)",
+    "requests (>=2.32.5,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "user_data_project", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
